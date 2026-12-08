@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 9 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot;
+          content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;College Student Portal&lt;/title&gt;
+
+    &lt;style&gt;
+    body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #222;
+        }
+
+        header {
+            background-color: #253f68;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #344f78;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+        max-width: 850px;
+        margin: auto;
+        padding: 20px;
+        }
+
+        section {
+        background-color: white;
+        padding: 20px;
+        margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        }
+
+        button {
+        background-color: #253f68;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        }
+
+        button:hover {
+        background-color: #4169a0;
+        }
+
+        #message {
+        color: green;
+            font-weight: bold;
+        }
+        footer {
+        background-color: #253f68;
+        color: white;
+        text-align: center;
+            padding: 15px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;College Student Portal&lt;/h1&gt;
+        &lt;p&gt;Welcome to Chitkara University&lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;nav aria-label=&quot;Main Navigation&quot;&gt;
+        &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;#courses&quot;&gt;Courses&lt;/a&gt;
+        &lt;a href=&quot;#profile&quot;&gt;Profile&lt;/a&gt;
+        &lt;a href=&quot;#feedback&quot;&gt;Feedback&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main&gt;
+
+        &lt;section id=&quot;home&quot;&gt;
+            &lt;h2&gt;Welcome Student!&lt;/h2&gt;
+            &lt;p&gt;Access your courses, profile
+            and college information easily.&lt;/p&gt;
+            &lt;a href=&quot;#courses&quot;&gt;
+                &lt;button type=&quot;button&quot;&gt;View Courses&lt;/button&gt;
+            &lt;/a&gt;
+        &lt;/section&gt;
+
+        &lt;section id=&quot;courses&quot;&gt;
+            &lt;h2&gt;Available Courses&lt;/h2&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Computer Science Engineering&lt;/li&gt;
+                &lt;li&gt;Artificial Intelligence&lt;/li&gt;
+                &lt;li&gt;Web Development&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/section&gt;
+
+        &lt;section id=&quot;profile&quot;&gt;
+            &lt;h2&gt;Student Profile&lt;/h2&gt;
+
+            &lt;form id=&quot;profileForm&quot;&gt;
+                &lt;label for=&quot;name&quot;&gt;Student Name:&lt;/label&gt;
+                &lt;input type=&quot;text&quot; id=&quot;name&quot; required&gt;
+
+                &lt;label for=&quot;email&quot;&gt;Email:&lt;/label&gt;
+                &lt;input type=&quot;email&quot; id=&quot;email&quot; required&gt;
+
+                &lt;label for=&quot;course&quot;&gt;Select Course:&lt;/label&gt;
+                &lt;select id=&quot;course&quot; required&gt;
+                    &lt;option value=&quot;&quot;&gt;Choose Course&lt;/option&gt;
+                    &lt;option&gt;CSE&lt;/option&gt;
+                    &lt;option&gt;AI&lt;/option&gt;
+                    &lt;option&gt;Web Development&lt;/option&gt;
+                &lt;/select&gt;
+
+                &lt;button type=&quot;submit&quot;&gt;Save Profile&lt;/button&gt;
+            &lt;/form&gt;
+
+            &lt;p id=&quot;message&quot; role=&quot;status&quot;&gt;&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;section id=&quot;feedback&quot;&gt;
+            &lt;h2&gt;Student Feedback&lt;/h2&gt;
+
+            &lt;form id=&quot;feedbackForm&quot;&gt;
+                &lt;label for=&quot;comments&quot;&gt;Your Feedback:&lt;/label&gt;
+                &lt;textarea id=&quot;comments&quot; rows=&quot;4&quot;
+                          required&gt;&lt;/textarea&gt;
+
+                &lt;button type=&quot;submit&quot;&gt;Submit Feedback&lt;/button&gt;
+                &lt;/form&gt;
+
+            &lt;p id=&quot;feedbackMessage&quot; role=&quot;status&quot;&gt;&lt;/p&gt;
+        &lt;/section&gt;
+
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2026 College Student Portal&lt;/p&gt;
+    &lt;/footer&gt;
+
+    &lt;script&gt;
+        document.getElementById(&quot;profileForm&quot;)
+        .addEventListener(&quot;submit&quot;, function(event) {
+        event.preventDefault();
+                document.getElementById(&quot;message&quot;)
+                    .textContent = &quot;Profile saved successfully!&quot;;
+            });
+
+        document.getElementById(&quot;feedbackForm&quot;)
+        .addEventListener(&quot;submit&quot;, function(event) {
+        event.preventDefault();
+                document.getElementById(&quot;feedbackMessage&quot;)
+                .textContent = &quot;Thank you for your feedback!&quot;;
+                document.getElementById(&quot;feedbackMessage&quot;)
+                    .style.color = &quot;green&quot;;
+                this.reset();
+            });
+    &lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

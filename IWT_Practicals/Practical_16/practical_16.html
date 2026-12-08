@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 16 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;CSS Pseudo Classes and Elements&lt;/title&gt;
+&lt;style&gt;
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f6f9;
+text-align: center;
+margin: 0;
+}
+header {
+background-color: #253f68;
+color: white;
+padding: 20px;
+}
+/* ::before Pseudo-element */
+h1::before {
+content: &quot;★ &quot;;
+color: yellow;
+}
+/* ::after Pseudo-element */
+h1::after {
+content: &quot; ★&quot;;
+color: yellow;
+}
+.container {
+background-color: white;
+width: 70%;
+margin: 30px auto;
+padding: 20px;
+border-radius: 10px;
+}
+/* Hover Pseudo-class */
+button {
+background-color: #253f68;
+padding: 12px 25px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: orange;
+color: black;
+}
+/* Focus Pseudo-class */
+input:focus {
+border: 2px solid blue;
+outline: 2px solid lightblue;
+}
+input {
+padding: 10px;
+margin: 10px;
+}
+/* First-child Pseudo-class */
+li:first-child {
+color: green;
+font-weight: bold;
+}
+/* Last-child Pseudo-class */
+li:last-child {
+color: red;
+}
+/* ::before Decorative Content */
+h2::before {
+content: &quot;➤ &quot;;
+color: orange;
+}
+/* ::after Decorative Content */
+.note::after {
+content: &quot; ✔&quot;;
+color: green;
+}
+ul {
+display: inline-block;
+text-align: left;
+}
+li {
+margin: 10px;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+&lt;h1&gt;Welcome to CSS Styling&lt;/h1&gt;
+&lt;/header&gt;
+&lt;main class=&quot;container&quot;&gt;
+&lt;h2&gt;CSS Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Pseudo Classes&lt;/li&gt;
+&lt;li&gt;Pseudo Elements&lt;/li&gt;
+&lt;li&gt;CSS Selectors&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Student Login&lt;/h2&gt;
+&lt;label for=&quot;name&quot;&gt;Student Name:&lt;/label&gt;
+&lt;input type=&quot;text&quot; id=&quot;name&quot;
+placeholder=&quot;Enter your name&quot;&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;button type=&quot;button&quot;&gt;Submit&lt;/button&gt;
+&lt;p class=&quot;note&quot;&gt;
+CSS makes webpages attractive
+&lt;/p&gt;
+&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

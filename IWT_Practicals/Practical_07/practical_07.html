@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 7 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;Student Registration Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Chitkara University&lt;/h1&gt;
+&lt;h2&gt;Student Registration Form&lt;/h2&gt;
+&lt;form action=&quot;#&quot; method=&quot;post&quot;&gt;
+&lt;label&gt;Full Name:&lt;/label&gt;
+&lt;input type=&quot;text&quot; name=&quot;name&quot;
+placeholder=&quot;Enter your name&quot;
+pattern=&quot;[A-Za-z ]+&quot;
+minlength=&quot;3&quot; maxlength=&quot;30&quot;
+title=&quot;Enter only letters&quot;
+required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Email:&lt;/label&gt;
+&lt;input type=&quot;email&quot; name=&quot;email&quot;
+placeholder=&quot;Enter your email&quot;
+required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Password:&lt;/label&gt;
+&lt;input type=&quot;password&quot; name=&quot;password&quot;
+minlength=&quot;8&quot; maxlength=&quot;16&quot;
+placeholder=&quot;Enter password&quot;
+required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Age:&lt;/label&gt;
+&lt;input type=&quot;number&quot; name=&quot;age&quot;
+min=&quot;16&quot; max=&quot;30&quot; required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;tel&quot; name=&quot;phone&quot;
+pattern=&quot;[0-9]{10}&quot;
+maxlength=&quot;10&quot;
+placeholder=&quot;10-digit number&quot;
+title=&quot;Enter exactly 10 digits&quot;
+required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Gender:&lt;/label&gt;
+&lt;input type=&quot;radio&quot; name=&quot;gender&quot;
+value=&quot;Male&quot; required&gt; Male
+&lt;input type=&quot;radio&quot; name=&quot;gender&quot;
+value=&quot;Female&quot;&gt; Female
+&lt;input type=&quot;radio&quot; name=&quot;gender&quot;
+value=&quot;Other&quot;&gt; Other
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Select Course:&lt;/label&gt;
+&lt;select name=&quot;course&quot; required&gt;
+&lt;option value=&quot;&quot;&gt;Select Course&lt;/option&gt;
+&lt;option value=&quot;CSE&quot;&gt;B.Tech CSE&lt;/option&gt;
+&lt;option value=&quot;AI&quot;&gt;B.Tech AI&lt;/option&gt;
+&lt;option value=&quot;ECE&quot;&gt;B.Tech ECE&lt;/option&gt;
+&lt;option value=&quot;BCA&quot;&gt;BCA&lt;/option&gt;
+&lt;/select&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;label&gt;Address:&lt;/label&gt;&lt;br&gt;
+&lt;textarea name=&quot;address&quot; rows=&quot;4&quot; cols=&quot;35&quot;
+minlength=&quot;10&quot; maxlength=&quot;100&quot;
+placeholder=&quot;Enter your address&quot;
+required&gt;&lt;/textarea&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot; value=&quot;Register&quot;&gt;
+&lt;input type=&quot;reset&quot; value=&quot;Clear&quot;&gt;
+&lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

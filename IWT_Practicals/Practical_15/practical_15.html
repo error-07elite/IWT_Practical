@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 15 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot;
+          content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Responsive News Portal&lt;/title&gt;
+
+    &lt;style&gt;
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+        margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background-color: #253f68;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+        nav {
+            background-color: #344f78;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            padding: 1rem;
+        }
+
+        nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+
+        }
+
+        .news-container {
+        display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2vw;
+            width: 90%;
+            margin: 2rem auto;
+        }
+
+        .news-card {
+        background-color: white;
+        padding: 1.5rem;
+        border-radius: 10px;
+            box-shadow: 0 2px 5px #ccc;
+        }
+
+        .news-card h2 {
+        color: #253f68;
+            font-size: 1.4rem;
+        }
+
+        .news-card p {
+        font-size: 1rem;
+            line-height: 1.6;
+        }
+        footer {
+        background-color: #253f68;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        /* Tablet */
+        @media (max-width: 900px) {
+        .news-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+        .news-container {
+        grid-template-columns: 1fr;
+        width: 95%;
+            }
+            nav {
+            flex-direction: column;
+            align-items: center;
+            }
+
+            header h1 {
+            font-size: 1.6rem;
+            }
+
+            .news-card {
+                padding: 1rem;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;Daily News Portal&lt;/h1&gt;
+        &lt;p&gt;Latest News and Updates&lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;nav aria-label=&quot;Main Navigation&quot;&gt;
+        &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;#technology&quot;&gt;Technology&lt;/a&gt;
+        &lt;a href=&quot;#sports&quot;&gt;Sports&lt;/a&gt;
+        &lt;a href=&quot;#education&quot;&gt;Education&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main class=&quot;news-container&quot; id=&quot;home&quot;&gt;
+
+        &lt;article class=&quot;news-card&quot; id=&quot;technology&quot;&gt;
+            &lt;h2&gt;Technology News&lt;/h2&gt;
+            &lt;p&gt;Artificial Intelligence is transforming
+            industries with new innovations.&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;article class=&quot;news-card&quot; id=&quot;sports&quot;&gt;
+            &lt;h2&gt;Sports News&lt;/h2&gt;
+            &lt;p&gt;Sports events bring excitement
+            and entertainment to fans.&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;article class=&quot;news-card&quot; id=&quot;education&quot;&gt;
+            &lt;h2&gt;Education News&lt;/h2&gt;
+            &lt;p&gt;Online learning platforms are
+            improving access to education.&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;article class=&quot;news-card&quot;&gt;
+            &lt;h2&gt;Business News&lt;/h2&gt;
+            &lt;p&gt;Digital businesses are growing
+            with modern technologies.&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;article class=&quot;news-card&quot;&gt;
+            &lt;h2&gt;Health News&lt;/h2&gt;
+            &lt;p&gt;Healthy habits and regular exercise
+            improve overall well-being.&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;article class=&quot;news-card&quot;&gt;
+            &lt;h2&gt;Entertainment News&lt;/h2&gt;
+            &lt;p&gt;Movies and music continue to
+            entertain audiences worldwide.&lt;/p&gt;
+        &lt;/article&gt;
+
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2026 Daily News Portal&lt;/p&gt;
+    &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 10 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot;
+          content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Accessible Student Portal&lt;/title&gt;
+
+    &lt;style&gt;
+    body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header, footer {
+        background: #253f68;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background: #344f78;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+        outline: 3px solid #e5a000;
+        outline-offset: 3px;
+        }
+
+        .skip-link {
+        position: absolute;
+        left: -9999px;
+        }
+
+        .skip-link:focus {
+        left: 10px;
+        top: 10px;
+        background: white;
+        padding: 10px;
+            z-index: 10;
+        }
+
+        main {
+        max-width: 800px;
+        margin: auto;
+            padding: 20px;
+        }
+         section {
+         background: white;
+         padding: 20px;
+         margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        label {
+        display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+        }
+         button {
+         background: #253f68;
+         color: white;
+         padding: 10px 20px;
+         border: none;
+         border-radius: 5px;
+         cursor: pointer;
+         margin-top: 15px;
+        }
+
+        button:hover {
+        background: #4169a0;
+
+        }
+
+        #message {
+        color: #176b35;
+            font-weight: bold;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;a href=&quot;#main&quot; class=&quot;skip-link&quot;&gt;
+        Skip to Main Content
+    &lt;/a&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;College Student Portal&lt;/h1&gt;
+        &lt;p&gt;Accessible Learning Platform&lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;nav aria-label=&quot;Main Navigation&quot;&gt;
+        &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;#courses&quot;&gt;Courses&lt;/a&gt;
+        &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;main id=&quot;main&quot;&gt;
+
+        &lt;section id=&quot;home&quot;&gt;
+            &lt;h2&gt;Welcome Students&lt;/h2&gt;
+
+            &lt;img src=&quot;https://placehold.co/300x150/png&quot;
+            alt=&quot;Placeholder banner for the student portal&quot;
+            width=&quot;300&quot; height=&quot;150&quot;&gt;
+
+            &lt;p&gt;Welcome to our student portal.
+               Explore courses and submit feedback.&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;section id=&quot;courses&quot;&gt;
+            &lt;h2&gt;Available Courses&lt;/h2&gt;
+
+            &lt;article&gt;
+                &lt;h3&gt;Computer Science Engineering&lt;/h3&gt;
+                &lt;p&gt;Learn programming and technology.&lt;/p&gt;
+            &lt;/article&gt;
+
+            &lt;article&gt;
+                &lt;h3&gt;Web Development&lt;/h3&gt;
+                &lt;p&gt;Learn HTML, CSS and JavaScript.&lt;/p&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+
+        &lt;section id=&quot;contact&quot;&gt;
+            &lt;h2&gt;Student Feedback Form&lt;/h2&gt;
+
+            &lt;form id=&quot;feedbackForm&quot;&gt;
+
+                &lt;label for=&quot;name&quot;&gt;
+                    Full Name (Required):
+                &lt;/label&gt;
+                &lt;input type=&quot;text&quot; id=&quot;name&quot;
+                name=&quot;name&quot; required
+                autocomplete=&quot;name&quot;&gt;
+
+                &lt;label for=&quot;email&quot;&gt;
+                    Email Address (Required):
+                    &lt;/label&gt;
+                &lt;input type=&quot;email&quot; id=&quot;email&quot;
+                name=&quot;email&quot; required
+                autocomplete=&quot;email&quot;&gt;
+
+                &lt;label for=&quot;feedback&quot;&gt;
+                Your Feedback (Required):
+                &lt;/label&gt;
+                &lt;textarea id=&quot;feedback&quot;
+                name=&quot;feedback&quot;
+                rows=&quot;4&quot; required&gt;&lt;/textarea&gt;
+
+                &lt;button type=&quot;submit&quot;&gt;
+                    Submit Feedback
+                &lt;/button&gt;
+
+            &lt;/form&gt;
+
+            &lt;p id=&quot;message&quot; role=&quot;status&quot;
+            aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+        &lt;/section&gt;
+
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2026 College Student Portal&lt;/p&gt;
+    &lt;/footer&gt;
+
+    &lt;script&gt;
+        document.getElementById(&quot;feedbackForm&quot;)
+        .addEventListener(&quot;submit&quot;, function(event) {
+                event.preventDefault();
+
+                document.getElementById(&quot;message&quot;)
+                    .textContent =
+                    &quot;Feedback submitted successfully!&quot;;
+
+                this.reset();
+            });
+    &lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
